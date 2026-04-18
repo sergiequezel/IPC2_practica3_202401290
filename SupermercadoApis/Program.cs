@@ -1,9 +1,7 @@
 var builder = WebApplication.CreateBuilder(args);
 
-// 👉 Agregar soporte para controllers
 builder.Services.AddControllers();
 
-// 👉 Swagger (interfaz para probar API)
 builder.Services.AddEndpointsApiExplorer();
 builder.Services.AddSwaggerGen();
 
@@ -15,10 +13,8 @@ if (app.Environment.IsDevelopment())
     app.UseSwaggerUI();
 }
 
-// Opcional (puedes dejarlo o quitarlo)
 app.UseHttpsRedirection();
 
-// 👉 MAPEAR CONTROLLERS (ESTO ES LO MÁS IMPORTANTE)
 app.MapControllers();
 
 app.Run();
