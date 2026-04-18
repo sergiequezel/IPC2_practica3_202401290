@@ -1,0 +1,20 @@
+[
+  {
+    "Id": 2,
+    "Nombre": "Laptop",
+    "Categoria": "Tecnologia",
+    "Descripcion": "Laptop cifrada",
+    "Precio": 14222,
+    "Stock": 122,
+    "FechaVencimiento": null
+  },
+  {
+    "Id": 3,
+    "Nombre": "Telefono iPhone 12 Pro",
+    "Categoria": "Tecnologia",
+    "Descripcion": "Ninguna",
+    "Precio": 12000,
+    "Stock": 12,
+    "FechaVencimiento": null
+  }
+]

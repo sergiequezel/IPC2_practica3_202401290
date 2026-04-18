@@ -1,0 +1,40 @@
+@page "{id:int}"
+@model SupermercadoRazor.Pages.Productos.EditModel
+
+<div class="container mt-4">
+    <h2>Editar Producto</h2>
+
+    <form method="post" class="card p-4 shadow">
+
+        <input type="hidden" asp-for="Producto.Id" />
+
+        <div class="mb-3">
+            <label>Nombre</label>
+            <input asp-for="Producto.Nombre" class="form-control" />
+        </div>
+
+        <div class="mb-3">
+            <label>Categoría</label>
+            <input asp-for="Producto.Categoria" class="form-control" />
+        </div>
+
+        <div class="mb-3">
+            <label>Descripción</label>
+            <input asp-for="Producto.Descripcion" class="form-control" />
+        </div>
+
+        <div class="mb-3">
+            <label>Precio</label>
+            <input asp-for="Producto.Precio" class="form-control" />
+        </div>
+
+        <div class="mb-3">
+            <label>Stock</label>
+            <input asp-for="Producto.Stock" class="form-control" />
+        </div>
+
+        <button type="submit" class="btn btn-warning">Actualizar</button>
+        <a asp-page="Index" class="btn btn-secondary">Cancelar</a>
+
+    </form>
+</div>
